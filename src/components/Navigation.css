@@ -1,0 +1,136 @@
+.gt-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  height: 60px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(90deg, #1b1035 0%, #2a1654 100%);
+  border-bottom: 1px solid rgba(196, 167, 255, 0.22);
+  color: #f5f0ff;
+}
+
+.gt-hamburger {
+  width: 40px;
+  height: 40px;
+  border: 1px solid rgba(196, 167, 255, 0.3);
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.05);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.gt-hamburger span {
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: #f5f0ff;
+}
+
+.gt-brand {
+  font-size: 1.15rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.gt-account-pill {
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: rgba(155, 92, 255, 0.25);
+  border: 1px solid rgba(196, 167, 255, 0.35);
+  color: #f5f0ff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.gt-account-pill:hover,
+.gt-hamburger:hover {
+  background: rgba(155, 92, 255, 0.38);
+}
+
+.gt-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: rgba(10, 6, 20, 0.65);
+}
+
+.gt-drawer {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  width: 270px;
+  height: 100vh;
+  background: #180e2e;
+  border-right: 1px solid rgba(196, 167, 255, 0.25);
+  transform: translateX(-100%);
+  transition: transform 0.22s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.gt-drawer.is-open {
+  transform: translateX(0);
+}
+
+.gt-drawer-header {
+  height: 60px;
+  padding: 0 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(196, 167, 255, 0.18);
+  color: #ffffff;
+  font-weight: 700;
+}
+
+.gt-close-btn {
+  width: 34px;
+  height: 34px;
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+  color: #e4d8ff;
+  font-size: 1.05rem;
+  cursor: pointer;
+}
+
+.gt-close-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.gt-drawer-nav {
+  padding: 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.gt-nav-link {
+  padding: 11px 14px;
+  border-radius: 10px;
+  color: #dfd3ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.gt-nav-link:hover {
+  background: rgba(155, 92, 255, 0.18);
+  color: #ffffff;
+}
+
+.gt-nav-link.is-active {
+  background: #7c3aed;
+  color: #ffffff;
+  font-weight: 600;
+}
